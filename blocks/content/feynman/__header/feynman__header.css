@@ -1,0 +1,6 @@
+.feynman__header {
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  align-items: center;
+}

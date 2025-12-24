@@ -1,0 +1,8 @@
+.digits {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin: 100px 0 100px 0;
+}

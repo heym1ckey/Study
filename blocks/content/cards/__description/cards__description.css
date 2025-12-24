@@ -1,0 +1,6 @@
+.cards__description {
+  /* width: 230px; */
+  line-height: 23px;
+  font-size: 18px; /* Можно увеличить на 1 пункт */
+  font-weight: 400;
+}
